@@ -2,7 +2,7 @@
   "name": "decisions-log",
   "description": "Project decision log for Claude Code.",
   "owner": {
-    "name": "OWNER"
+    "name": "n8peace"
   },
   "plugins": [
     {

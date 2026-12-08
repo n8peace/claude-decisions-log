@@ -6,10 +6,10 @@ Decisions can get lost across sessions. The log keeps the owner's exact words be
 
 ## Install
 
-After this repository is hosted, replace `OWNER` with its GitHub owner and run these commands in Claude Code:
+Run these commands in Claude Code:
 
 ```text
-/plugin marketplace add OWNER/claude-decisions-log
+/plugin marketplace add n8peace/claude-decisions-log
 /plugin install decisions-log@decisions-log
 ```
 
