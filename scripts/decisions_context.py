@@ -40,14 +40,14 @@ def main(root):
         return
 
     rows = [line for line in document.splitlines() if ROW.match(line)]
-    owner = os.environ.get("DECISIONS_OWNER") or "the owner"
+    owner = os.getenv("DECISIONS_OWNER") or "the owner"
     try:
-        days = max(0, int(os.environ.get("DECISIONS_DAYS", "3")))
+        days = max(0, int(os.getenv("DECISIONS_DAYS", "3")))
     except ValueError:
         days = 3
     try:
-        today = datetime.date.fromisoformat(os.environ["DECISIONS_TODAY"])
-    except (KeyError, ValueError):
+        today = datetime.date.fromisoformat(os.getenv("DECISIONS_TODAY") or "")
+    except ValueError:
         today = datetime.date.today()
     cutoff = (today - datetime.timedelta(days=days)).isoformat()
 
