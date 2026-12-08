@@ -1,0 +1,9 @@
+{
+  "name": "decisions-log",
+  "version": "0.1.0",
+  "description": "Keep project decisions visible across Claude Code sessions.",
+  "author": {
+    "name": "claude-decisions-log contributors"
+  },
+  "license": "MIT"
+}

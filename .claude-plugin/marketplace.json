@@ -1,0 +1,14 @@
+{
+  "name": "decisions-log",
+  "description": "Project decision log for Claude Code.",
+  "owner": {
+    "name": "OWNER"
+  },
+  "plugins": [
+    {
+      "name": "decisions-log",
+      "source": "./",
+      "description": "Show recent decisions at session start and find older decisions by topic."
+    }
+  ]
+}
